@@ -1,0 +1,2 @@
+streamlit>=1.54,<2
+qrcode[pil]>=8,<9
